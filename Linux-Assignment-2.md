@@ -41,6 +41,59 @@ cp fl02.txt project/file.txt**
 
 <img width="489" height="508" alt="image" src="https://github.com/user-attachments/assets/2812e1f4-0618-46ec-8aba-7f879dc7c346" />
 
+## 5.copy project directory into u01 directory
+
+**To Copy Project Directory into u01 directory**
+
+**Use Command :- cp -R project u01**
+
+**To View Copied Directory in u01 Directory Use Command :-  ls -l u01**
+
+<img width="436" height="215" alt="image" src="https://github.com/user-attachments/assets/c91c8807-bf11-4e5f-aad8-3d048248ed4a" />
+
+
+## 6.Hide project directory
+
+**To Hide Project Directory Command :- mv project .project**
+
+**To See directory hide or not use Command :-  ls -l**
+
+<img width="445" height="723" alt="image" src="https://github.com/user-attachments/assets/f790d617-043e-464f-8e43-89aded1404af" />
+
+## 7.Unhide project directory
+
+** Unhinde project directory command :- mv .project project**
+
+**To See directory unhide or not command :- ls -l**
+
+<img width="581" height="730" alt="image" src="https://github.com/user-attachments/assets/d0e55ecb-028a-4bee-8abf-37f52c171b2f" />
+
+
+## 8.rename project directory as project_new
+
+**Command :- mv project project_new**
+
+** To See the Change Use Command :- ls -l**
+
+<img width="469" height="728" alt="image" src="https://github.com/user-attachments/assets/0ac11e2d-f66e-4dab-b407-f9266ae0a1d1" />
+
+
+## 9.Remove project_new directory
+
+**Command :- rm -R project_new**
+
+**To see directory remove or not command :- ls -l**
+
+<img width="455" height="725" alt="image" src="https://github.com/user-attachments/assets/c401474d-1ee4-40dc-909f-614d96d24d31" />
+
+
+## 10.search linux word in the file fl02.txt
+
+**Command grep -R linux fl02.txt (i- use for ignoring case sense uppercase or lowercase**
+
+<img width="645" height="187" alt="image" src="https://github.com/user-attachments/assets/ddc7f89a-44c0-4c0e-aa06-551ff1670aae" />
+
+## 11.Display all lines from file fl02.txt except the lines with word linux
 
 
 
