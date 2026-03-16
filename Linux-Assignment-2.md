@@ -95,6 +95,8 @@ cp fl02.txt project/file.txt**
 
 ## 11.Display all lines from file fl02.txt except the lines with word linux
 
+**Command :- grep -iv linux fl02.txt**
 
+<img width="661" height="421" alt="image" src="https://github.com/user-attachments/assets/126744bf-01b5-4ba8-a437-467b8ca13c6b" />
 
 
